@@ -1,6 +1,6 @@
 /**
  * genpac 1.3.0
- * Generated: 12/7/2026, 1:25:52 AM
+ * Generated: 12/8/2026, 6:30:59 AM
  * GFWList Last-Modified: Fri, 04 Dec 2026 09:44:13 +0000
  * GFWList From: online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
  */
