@@ -1,7 +1,7 @@
 /**
  * genpac 1.3.0
- * Generated: 12/17/2026, 1:00:15 AM
- * GFWList Last-Modified: Fri, 11 Dec 2026 10:07:29 +0000
+ * Generated: 12/17/2026, 10:59:22 PM
+ * GFWList Last-Modified: Thu, 17 Dec 2026 13:58:08 +0000
  * GFWList From: online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
  */
 
@@ -2819,6 +2819,7 @@ var rules = [
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?lzjscript\\.com",
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?lzmtnews\\.org",
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?leonardo\\.ai",
+            "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?mobilism\\.org",
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?my-formosa\\.com\\.tw",
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?moneynet\\.com\\.tw",
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?master-insight\\.com",
