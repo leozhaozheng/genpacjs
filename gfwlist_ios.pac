@@ -1,7 +1,7 @@
 /**
  * genpac 1.3.0
- * Generated: 12/24/2026, 11:42:03 PM
- * GFWList Last-Modified: Fri, 18 Dec 2026 13:58:24 +0000
+ * Generated: 12/25/2026, 11:31:02 PM
+ * GFWList Last-Modified: Fri, 25 Dec 2026 15:06:39 +0000
  * GFWList From: online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
  */
 
@@ -4194,6 +4194,7 @@ var rules = [
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?vrchat\\.com",
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?vrporn\\.com",
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?vtunnel\\.com",
+            "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?welib\\.gl",
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?waifulabs\\.com",
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?womany\\.net",
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?wallhaven\\.cc",
